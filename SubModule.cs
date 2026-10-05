@@ -26,8 +26,9 @@ namespace MixedGearVisualFix
                 bool balancedTournamentArmorLoaded = IsModLoaded("BalancedTournamentArmor");
                 bool banditMilitiasReduxLoaded = IsModLoaded("BanditMilitiasRedux");
                 bool cultureDiversityModLoaded = IsModLoaded("CultureDiversityMod");
+                bool noblesBuyStuffLoaded = IsModLoaded("NoblesBuyStuff");
 
-                if (lordsGearLoaded || dressTheWandererLoaded || universalAutoEquipmentLoaded || balancedTournamentArmorLoaded || banditMilitiasReduxLoaded || cultureDiversityModLoaded)
+                if (lordsGearLoaded || dressTheWandererLoaded || universalAutoEquipmentLoaded || balancedTournamentArmorLoaded || banditMilitiasReduxLoaded || cultureDiversityModLoaded || noblesBuyStuffLoaded)
                 {
                     _harmony = new Harmony("MixedGearVisualFix");
                     _harmony.PatchAll(Assembly.GetExecutingAssembly());
@@ -59,6 +60,11 @@ namespace MixedGearVisualFix
                         if (!string.IsNullOrEmpty(modsDetected)) modsDetected += " & ";
                         modsDetected += "Culture Diversity";
                     }
+                    if (noblesBuyStuffLoaded)
+                    {
+                        if (!string.IsNullOrEmpty(modsDetected)) modsDetected += " & ";
+                        modsDetected += "Nobles Buy Stuff";
+                    }
 
                     InformationManager.DisplayMessage(new InformationMessage(
                         $"Invisible Items Fix: {modsDetected} detected, gear compatibility rules active.",
@@ -67,7 +73,7 @@ namespace MixedGearVisualFix
                 else
                 {
                     InformationManager.DisplayMessage(new InformationMessage(
-                        "Invisible Items Fix: No compatible mods detected (Lord's Gear, Dress The Wanderer, Universal Auto Equipment, Balanced Tournament Armor, Bandit Militias Redux or Culture Diversity required).",
+                        "Invisible Items Fix: No compatible mods detected (Lord's Gear, Dress The Wanderer, Universal Auto Equipment, Balanced Tournament Armor, Bandit Militias Redux, Culture Diversity or Nobles Buy Stuff required).",
                         Color.FromUint(0xFFFF00FF)));
                 }
             }

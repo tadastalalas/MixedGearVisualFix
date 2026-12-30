@@ -22,7 +22,7 @@ internal static class ItemFamilyClassifier
     private static readonly (string Token, ItemFamily Family)[] ModuleTokens =
     [
         ("EOE_Armoury", ItemFamily.EOE),
-        ("Ben's Armory", ItemFamily.EOE),   // Ben's Ultimate Armory: fits and does not fit like EOE. TODO-MGVF: see ItemFamily.Bens
+        ("Ben's Armory", ItemFamily.Bens),   // Ben's Ultimate Armory
         ("Terra_Armarium", ItemFamily.Terra),
         ("Anno Domini Dark Ages", ItemFamily.Anno),
     ];

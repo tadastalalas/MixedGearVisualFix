@@ -19,7 +19,7 @@
 [color=#93c47d][size=4]   This mod changes that.[/size][/color]
 
    Every time one of the supported mods has dressed somebody, this mod looks at the [color=#93c47d]body armor[/color]. Gloves or boots that do not fit it are [color=#93c47d]swapped for ones that do[/color].
-   For example: with EOE Flavour Pack and Lord's Gear, a lord buys an EOE body armor and still wears boots of the unmodded game. This mod gives him EOE boots of a similar tier.
+   For example: with EOE Flavour Pack and NoblesBuyStuff, a lord buys an EOE body armor and still wears boots of the unmodded game. This mod gives him EOE boots of a similar tier.
 
 [color=#ffff00][size=4]Quick answers[/size][/color]
    This mod is [color=#93c47d]plug and play[/color]: install it together with Harmony and play.
@@ -34,6 +34,10 @@
 [color=#ffff00][size=4]What's new in v1.5.7.0 (since v2.3.1)[/size][/color]
 [color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
 [color=#93c47d]   Fixed: bandit heroes of Bandit Militias Redux 1.5.7.0 and newer get fitting gloves and boots again.[/color]
+[color=#ffd966]   Fixed: troops of Universal Auto Equipment get fitting gloves and boots again.[/color]
+[color=#93c47d]   Fixed: gloves of the unmodded game are no longer used with body armors of Ben's Ultimate Armory, they leave gaps.[/color]
+[color=#ffd966]   With NoblesBuyStuff, civilian clothes that nobles buy are checked as well.[/color]
+[color=#93c47d]   Civilian outfits now get civilian gloves and boots.[/color]
 [color=#ffd966]   Mod Configuration Menu is supported, but not needed. The only setting is "Logging for debugging".[/color]
 [color=#93c47d]   The green message with item numbers at the start of a campaign is gone. The numbers are in the log file now.[/color]
 [color=#ffd966]   The version number now follows the game version.[/color]
@@ -42,7 +46,7 @@
 [color=#6fa8dc][size=3]Fitting gloves and boots[/size][/color]
 [color=#ffd966]   The body armor always stays, only gloves and boots are swapped.[/color]
 [color=#93c47d]   The new piece has a tier close to the body armor and the same culture when there is one, so the protection stays about the same.[/color]
-[color=#ffd966]   With wanderers and troops, civilian equipment is checked as well.[/color]
+[color=#ffd966]   With wanderers, troops and nobles who bought civilian clothes with NoblesBuyStuff, civilian equipment is checked as well. It gets civilian gloves and boots.[/color]
 
 [color=#6fa8dc][size=3]Wanderers[/size][/color]
 [color=#ffd966]   Wanderers are checked when you load a campaign and when a new one appears.[/color]
@@ -62,10 +66,14 @@
 [color=#93c47d]   ✔ Gloves of the unmodded game and of Anno Domini[/color]
 [color=#e06666]   ✘ Gloves of EOE Flavour Pack, Ben's Ultimate Armory and Terra Armarium[/color]
 
-[color=#6fa8dc]Body armors of EOE Flavour Pack, Ben's Ultimate Armory and Terra Armarium[/color]
+[color=#6fa8dc]Body armors of EOE Flavour Pack and Terra Armarium[/color]
 [color=#93c47d]   ✔ All gloves[/color]
-[color=#93c47d]   ✔ Boots of these three mods and of Anno Domini[/color]
+[color=#93c47d]   ✔ Boots of these two mods, Ben's Ultimate Armory and Anno Domini[/color]
 [color=#e06666]   ✘ Boots of the unmodded game[/color]
+
+[color=#6fa8dc]Body armors of Ben's Ultimate Armory[/color]
+[color=#93c47d]   ✔ Gloves and boots of Ben's Ultimate Armory, EOE Flavour Pack, Terra Armarium and Anno Domini[/color]
+[color=#e06666]   ✘ Gloves and boots of the unmodded game[/color]
 
 [color=#6fa8dc]Body armors of Anno Domini[/color]
 [color=#93c47d]   ✔ Boots of Anno Domini, EOE Flavour Pack, Ben's Ultimate Armory and Terra Armarium[/color]
@@ -80,9 +88,9 @@
 [color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/9064]Bandit Militias Redux[/url]
 [color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/5980]Culture Diversity Mod[/url][color=#93c47d] - civilians: gloves that do not fit are taken off, boots are swapped for cloth or leather ones[/color]
 [color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/8644]Dress The Wanderer[/url]
-[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/8299]Lord's Gear[/url]
 [color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/12366]NoblesBuyStuff - Smart NPC Equipment Upgrades[/url]
 [color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/8393]Universal Auto Equipment[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/8299]Lord's Gear[/url][color=#93c47d] - an older mod that does the same as NoblesBuyStuff. Use only one of the two, best NoblesBuyStuff[/color]
 
 [color=#6fa8dc]Armor mods with their own rules[/color]
 [color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/5565]Anno Domini - Dark Ages[/url]
@@ -127,7 +135,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#ffff00][size=4]Compatibility[/size][/color]
    Can be added/removed [color=#93c47d]anytime[/color].
    Does [color=#93c47d]not add data[/color] to save game files.
-[color=#93c47d]   One small Harmony patch[/color] for each supported mod you have. The game itself is not patched.
+[color=#93c47d]   One or two small Harmony patches[/color] for each supported mod you have. The game itself is not patched.
    A supported mod that is not installed is no problem.
 [color=#e06666]   Load it after the supported mods[/color], best as the last mod. If it is loaded before them, it cannot find them and does nothing for them.
 

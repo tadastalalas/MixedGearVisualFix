@@ -7,7 +7,5 @@ internal enum ItemFamily
     EOE,
     Terra,
     Anno,
-
-    // TODO-MGVF: never used, ItemFamilyClassifier puts Ben's Ultimate Armory into EOE. Meant: like EOE, but vanilla gloves do not fit its body armors.
-    Bens,
+    Bens,   // Ben's Ultimate Armory: like EOE, but vanilla gloves do not fit its body armors
 }

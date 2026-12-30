@@ -21,11 +21,11 @@ internal static class CompatibleGearSweeper
     {
         if (equipment == null) return;
         ItemObject? body = equipment[EquipmentIndex.Body].Item;
-        if (HasBadGloves(equipment, body)) Replace(equipment, EquipmentIndex.Gloves, body, CompatibleReplacementProvider.GetReplacementGlove(body));
-        if (HasBadBoots(equipment, body)) Replace(equipment, EquipmentIndex.Leg, body, CompatibleReplacementProvider.GetReplacementBoot(body));
+        if (HasBadGloves(equipment, body)) Replace(equipment, EquipmentIndex.Gloves, body, CompatibleReplacementProvider.GetReplacementGlove(body, equipment.IsCivilian));
+        if (HasBadBoots(equipment, body)) Replace(equipment, EquipmentIndex.Leg, body, CompatibleReplacementProvider.GetReplacementBoot(body, equipment.IsCivilian));
     }
 
-    // Civilians: gloves are taken off, boots are replaced by cloth or leather ones.
+    // Clothes of Culture Diversity Mod: gloves are taken off, boots are replaced by cloth or leather ones.
     internal static void SweepCivilianClothes(Equipment? equipment, int? seed)
     {
         if (equipment == null) return;

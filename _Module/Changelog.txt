@@ -5,8 +5,12 @@ MGVF v1.5.7.0 :
 - Added support for Mod Configuration Menu (optional). Without it, use the ModConfiguration.xml file in the mod folder.
 - Added a log file in the mod folder. It is off by default: "Logging for debugging".
 - Added translations of the settings (12 languages).
+- With NoblesBuyStuff, civilian clothes that nobles buy are checked as well.
+- Civilian outfits of wanderers, troops and nobles now get civilian gloves and boots.
 - The green message with item numbers at the start of a campaign is gone. The numbers are in the log file now.
 - Fixed: the gloves and boots of bandit heroes were no longer checked with Bandit Militias Redux 1.5.7.0 and newer.
+- Fixed: the gloves and boots of troops were no longer checked with newer versions of Universal Auto Equipment.
+- Fixed: gloves of the unmodded game were used with body armors of Ben's Ultimate Armory, where they leave gaps.
 
 MGVF v2.3.1 :
 

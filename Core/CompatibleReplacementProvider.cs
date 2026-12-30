@@ -19,23 +19,38 @@ internal static class CompatibleReplacementProvider
         _allBoots = null;
     }
 
-    internal static ItemObject? GetReplacementGlove(ItemObject? body)
+    // Civilian outfits only get civilian gloves. None fits = no gloves.
+    internal static ItemObject? GetReplacementGlove(ItemObject? body, bool civilian)
     {
         EnsureBuilt();
-        return Pick(_allGloves!, body, isGlove: true);
+        return Pick(_allGloves!, body, isGlove: true, civilian ? IsCivilianItem : null);
     }
 
-    internal static ItemObject? GetReplacementBoot(ItemObject? body)
+    // Civilian outfits get civilian boots. None fits = any boots, nobody walks barefoot.
+    internal static ItemObject? GetReplacementBoot(ItemObject? body, bool civilian)
     {
         EnsureBuilt();
-        return Pick(_allBoots!, body, isGlove: false);
+        ItemObject? boots = civilian ? Pick(_allBoots!, body, isGlove: false, IsCivilianItem) : null;
+        return boots ?? Pick(_allBoots!, body, isGlove: false);
+    }
+
+    // False for gloves or boots that do not fit the body armor when no civilian piece could replace them.
+    internal static bool IsCivilianPieceUsable(ItemObject? body, ItemObject piece)
+    {
+        EnsureBuilt();
+        return piece.ItemType switch
+        {
+            ItemObject.ItemTypeEnum.HandArmor => GearCompatibilityRules.IsGloveAllowed(body, piece) || Pick(_allGloves!, body, isGlove: true, IsCivilianItem) != null,
+            ItemObject.ItemTypeEnum.LegArmor => GearCompatibilityRules.IsBootAllowed(body, piece) || Pick(_allBoots!, body, isGlove: false, IsCivilianItem) != null,
+            _ => true,
+        };
     }
 
     // The same seed always gives the same boots.
     internal static ItemObject? GetReplacementCivilianBoot(ItemObject? body, int? seed)
     {
         EnsureBuilt();
-        return Pick(_allBoots!, body, isGlove: false, civilianOnly: true, seed);
+        return Pick(_allBoots!, body, isGlove: false, IsCivilianMaterial, seed);
     }
 
     private static void EnsureBuilt()
@@ -59,13 +74,13 @@ internal static class CompatibleReplacementProvider
         _allBoots = boots;
     }
 
-    private static ItemObject? Pick(List<ItemObject> pool, ItemObject? body, bool isGlove, bool civilianOnly = false, int? seed = null)
+    private static ItemObject? Pick(List<ItemObject> pool, ItemObject? body, bool isGlove, Predicate<ItemObject>? filter = null, int? seed = null)
     {
         List<ItemObject> compatible = [];
         for (int i = 0; i < pool.Count; i++)
         {
             ItemObject candidate = pool[i];
-            if (civilianOnly && !IsCivilianMaterial(candidate)) continue;
+            if (filter != null && !filter(candidate)) continue;
             bool allowed = isGlove ? GearCompatibilityRules.IsGloveAllowed(body, candidate) : GearCompatibilityRules.IsBootAllowed(body, candidate);
             if (allowed) compatible.Add(candidate);
         }
@@ -98,6 +113,8 @@ internal static class CompatibleReplacementProvider
             if (Math.Abs(items[i].Tierf - tier) <= closest + Balance.TierBand) finalists.Add(items[i]);
         return finalists;
     }
+
+    private static bool IsCivilianItem(ItemObject item) => item.IsCivilian;
 
     private static bool IsCivilianMaterial(ItemObject item) =>
         item.ArmorComponent?.MaterialType is ArmorComponent.ArmorMaterialTypes.Cloth or ArmorComponent.ArmorMaterialTypes.Leather;

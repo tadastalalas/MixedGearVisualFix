@@ -28,10 +28,12 @@ internal static class ModCompat
         DressTheWandererCompat.TryApply(harmony);
         LordsGearCompat.TryApply(harmony);
         NoblesBuyStuffCompat.TryApply(harmony);
+        NoblesBuyStuffPurchaseCompat.TryApply(harmony);
         UniversalAutoEquipmentCompat.TryApply(harmony);
+        UniversalAutoEquipmentStoreCompat.TryApply(harmony);
     }
 
-    // Adds patchClass.Postfix to the method. typeNames: the class in the newest version of the mod first, then its older names.
+    // Adds patchClass.Prefix and patchClass.Postfix, whichever it has, to the method. typeNames: the class in the newest version of the mod first, then its older names.
     internal static void TryPatch(Harmony harmony, string modName, Type patchClass, string methodName, params string[] typeNames)
     {
         try
@@ -46,8 +48,8 @@ internal static class ModCompat
                 return;
             }
 
-            harmony.Patch(method, postfix: new HarmonyMethod(patchClass, "Postfix"));
-            Patched.Add(modName);
+            harmony.Patch(method, prefix: FindPatch(patchClass, "Prefix"), postfix: FindPatch(patchClass, "Postfix"));
+            if (!Patched.Contains(modName)) Patched.Add(modName);
         }
         catch (Exception ex)
         {
@@ -55,7 +57,10 @@ internal static class ModCompat
         }
     }
 
-    private static Type? FindType(string[] typeNames)
+    private static HarmonyMethod? FindPatch(Type patchClass, string name) =>
+        AccessTools.DeclaredMethod(patchClass, name) is { } patch ? new HarmonyMethod(patch) : null;
+
+    internal static Type? FindType(params string[] typeNames)
     {
         for (int i = 0; i < typeNames.Length; i++)
             if (AccessTools.TypeByName(typeNames[i]) is { } type) return type;

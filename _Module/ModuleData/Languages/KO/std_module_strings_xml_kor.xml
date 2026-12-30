@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="한국어" />
+	</tags>
+	<strings>
+		<string id="MGVF_pT8wKz3" text="혼합 장비 외형 수정" />
+		<string id="MGVF_Vq2nXe7" text="기술 설정" />
+		<string id="MGVF_h6RbYs4" text="디버깅을 위한 로깅" />
+		<string id="MGVF_Lc9mJd5" text="디버깅을 위한 로깅(영어 전용). [기본값: 비활성화]" />
+	</strings>
+</base>

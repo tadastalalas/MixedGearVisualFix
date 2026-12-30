@@ -1,0 +1,56 @@
+MGVF v1.5.7.0 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+- The version number now follows the game version.
+- Added support for Mod Configuration Menu (optional). Without it, use the ModConfiguration.xml file in the mod folder.
+- Added a log file in the mod folder. It is off by default: "Logging for debugging".
+- Added translations of the settings (12 languages).
+- The green message with item numbers at the start of a campaign is gone. The numbers are in the log file now.
+- Fixed: the gloves and boots of bandit heroes were no longer checked with Bandit Militias Redux 1.5.7.0 and newer.
+
+MGVF v2.3.1 :
+
+- Items with "Civilian" tag will be taken in to account as well.
+
+MGVF v2.3.0 :
+
+- Added compatibility with "NoblesBuyStuff - Smart NPC Equipment Upgrades" mod by SimplyLucky.
+
+MGVF v2.2.0 :
+
+- Added compatibility with these armor mods:
+   "Bahamut's Armory (RBM compatible)"
+   "Ben's Ultimate Armory"
+   "Swadian armoury"
+   "Vaegir Armoury"
+
+MGVF v2.1.0 :
+
+- Added compatibility with Culture Diversity Mod by Ulfkarl.
+
+MGVF v2.0.0 :
+
+- Complete rework: replaced dumb hardcoded ban lists with a smart compatibility system.
+- Boots and gloves are now checked against the body armor the character is actually wearing, instead of being globally banned for everyone.
+- Incompatible gloves/boots are no longer just removed - they get replaced with a compatible item of closest tier to the body armor, same culture preferred (no more stat loss).
+- Armor mods are now detected and read automatically from their module folders - when EOE, Terra Armarium or Anno Domini update with new items, this mod picks them up without needing an update from me.
+- Anno Domini body armors now correctly accept all EOE boots and the two EOE glove models that actually fit them.
+- EOE and Terra Armarium boots are now allowed on vanilla body armors (they were needlessly banned before).
+- Vanilla gloves are now allowed on EOE and Terra Armarium body armors.
+- Added pair_exceptions.xml - you can now ban or force-allow any specific item combination yourself with a text editor, no waiting for me to update the mod.
+- Lord's Gear patch now covers the full shopping session instead of only the armor step.
+- Universal Auto Equipment patch now covers all equipment sets of a troop, including the fallback set.
+- Fixed a bug where a single missing supported mod could silently break all patches for the other mods (my bad programming mistake).
+- Civilian outfits remain untouched, as before.
+
+MGVF v1.1.1 :
+
+- Added gladiator_warlord_boots to the exclusion list from the mod Ludus Nova.
+
+MGVF v1.1.0 :
+
+- Added gloves exclusions.
+
+MGVF v1.0.0 :
+
+- Initial mod release.

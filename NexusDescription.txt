@@ -1,0 +1,162 @@
+[center][size=4]Many mods dress lords, wanderers and troops in new equipment [color=#93c47d]by themselves[/color].[/size]
+[size=4]This mod makes sure that their [color=#93c47d]gloves and boots fit the body armor[/color].[/size]
+[size=4][color=#ffd966]You only need it when you use armor mods.[/color][/size]
+
+[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
+
+[size=3][color=#e06666]Body armor of an armor mod with boots that do not fit:[/color][/size]
+[img]https://i.ibb.co/j9cGhJB8/Nexus-Desc-Problem1.jpg[/img] [img]https://i.ibb.co/NgMSvM7S/Nexus-Desc-Problem2.jpg[/img]
+
+[size=3][color=#e06666]Body armor with gloves that do not fit:[/color][/size]
+[img]https://i.ibb.co/nM8cDXdy/Nexus-Desc-Problem3.jpg[/img] [img]https://i.ibb.co/fGX9PGCs/Nexus-Desc-Problem4.jpg[/img][/center]
+
+[color=#ffff00][size=4]Why this mod exists[/size][/color]
+   Armor mods cut their body armors, gloves and boots in different ways. Mods that hand out equipment do not know that and mix everything.
+
+[color=#e06666]   A lord in an armor from a mod with boots of the unmodded game has a hole where his thighs should be.[/color]
+[color=#ea9999]   Gloves of an armor mod on an armor of the unmodded game leave gaps between the hand and the elbow, or bend the arm.[/color]
+
+[color=#93c47d][size=4]   This mod changes that.[/size][/color]
+
+   Every time one of the supported mods has dressed somebody, this mod looks at the [color=#93c47d]body armor[/color]. Gloves or boots that do not fit it are [color=#93c47d]swapped for ones that do[/color].
+   For example: with EOE Flavour Pack and Lord's Gear, a lord buys an EOE body armor and still wears boots of the unmodded game. This mod gives him EOE boots of a similar tier.
+
+[color=#ffff00][size=4]Quick answers[/size][/color]
+   This mod is [color=#93c47d]plug and play[/color]: install it together with Harmony and play.
+
+[color=#6fa8dc]   Do I have to configure something? [/color][color=#93c47d]No.[/color] It works right away.
+[color=#6fa8dc]   Can I add it to an ongoing save? [/color][color=#93c47d]Yes, anytime.[/color] You don't need a new campaign.
+[color=#6fa8dc]   Will it break my save? [/color][color=#93c47d]No.[/color] It writes nothing into your save, so you can also remove it anytime.
+[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony, but without armor mods it has nothing to do.
+[color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] It only touches gloves and boots, and only of characters that a supported mod has dressed, and of wanderers. A mod that [color=#e06666]hands out equipment[/color] and is not in the list below is not corrected. If you see something strange with another mod, tell me.
+[color=#6fa8dc]   Where do I put it in the load order? [/color][color=#93c47d]Last.[/color] It must be below the mods that hand out equipment, or it cannot find them.
+
+[color=#ffff00][size=4]What's new in v1.5.7.0 (since v2.3.1)[/size][/color]
+[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
+[color=#93c47d]   Fixed: bandit heroes of Bandit Militias Redux 1.5.7.0 and newer get fitting gloves and boots again.[/color]
+[color=#ffd966]   Mod Configuration Menu is supported, but not needed. The only setting is "Logging for debugging".[/color]
+[color=#93c47d]   The green message with item numbers at the start of a campaign is gone. The numbers are in the log file now.[/color]
+[color=#ffd966]   The version number now follows the game version.[/color]
+
+[color=#ffff00][size=4]Features[/size][/color]
+[color=#6fa8dc][size=3]Fitting gloves and boots[/size][/color]
+[color=#ffd966]   The body armor always stays, only gloves and boots are swapped.[/color]
+[color=#93c47d]   The new piece has a tier close to the body armor and the same culture when there is one, so the protection stays about the same.[/color]
+[color=#ffd966]   With wanderers and troops, civilian equipment is checked as well.[/color]
+
+[color=#6fa8dc][size=3]Wanderers[/size][/color]
+[color=#ffd966]   Wanderers are checked when you load a campaign and when a new one appears.[/color]
+[color=#f6b26b]   A wanderer who is your companion is checked, too.[/color]
+
+[color=#6fa8dc][size=3]New items are found by themselves[/size][/color]
+[color=#ffd966]   The mod reads the item files of the armor mods with their own rules (see the list below).[/color]
+[color=#93c47d]   When one of them adds new items, they work without an update of this mod.[/color]
+
+[color=#6fa8dc][size=3]Your own exceptions[/size][/color]
+[color=#ffd966]   Two pieces still clip? Forbid that pair yourself, or allow one that the mod swaps.[/color]
+[color=#93c47d]   You only need a text editor, see "Your own exceptions" below.[/color]
+
+[color=#ffff00][size=4]What fits together[/size][/color]
+[color=#6fa8dc]Body armors of the unmodded game[/color]
+[color=#93c47d]   ✔ All boots[/color]
+[color=#93c47d]   ✔ Gloves of the unmodded game and of Anno Domini[/color]
+[color=#e06666]   ✘ Gloves of EOE Flavour Pack, Ben's Ultimate Armory and Terra Armarium[/color]
+
+[color=#6fa8dc]Body armors of EOE Flavour Pack, Ben's Ultimate Armory and Terra Armarium[/color]
+[color=#93c47d]   ✔ All gloves[/color]
+[color=#93c47d]   ✔ Boots of these three mods and of Anno Domini[/color]
+[color=#e06666]   ✘ Boots of the unmodded game[/color]
+
+[color=#6fa8dc]Body armors of Anno Domini[/color]
+[color=#93c47d]   ✔ Boots of Anno Domini, EOE Flavour Pack, Ben's Ultimate Armory and Terra Armarium[/color]
+[color=#93c47d]   ✔ Gloves of Anno Domini and Terra Armarium, and the two EOE glove models that fit[/color]
+[color=#e06666]   ✘ Gloves and boots of the unmodded game[/color]
+
+   Items of all other mods count as items of the unmodded game. A character without a body armor does, too.
+
+[color=#ffff00][size=4]Supported mods[/size][/color]
+[color=#6fa8dc]Mods that hand out equipment[/color]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/3471]Balanced Tournament Armor[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/9064]Bandit Militias Redux[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/5980]Culture Diversity Mod[/url][color=#93c47d] - civilians: gloves that do not fit are taken off, boots are swapped for cloth or leather ones[/color]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/8644]Dress The Wanderer[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/8299]Lord's Gear[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/12366]NoblesBuyStuff - Smart NPC Equipment Upgrades[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/8393]Universal Auto Equipment[/url]
+
+[color=#6fa8dc]Armor mods with their own rules[/color]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/5565]Anno Domini - Dark Ages[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/12219]Ben's Ultimate Armory[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/7465]EOE Flavour Pack[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/7165]Terra Armarium[/url]
+
+[color=#6fa8dc]Armor mods that fit like the unmodded game[/color]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/4512]Bahamut's Armory (RBM compatible)[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/10278]Enhanced Troops Reforged[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/10468]Ludus Nova[/url][color=#93c47d] - not an armor mod, but it has one pair of boots[/color]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/7133]Norman Armory - Reworked[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2829]Open Source Armory[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2349]Swadian armoury[/url]
+[color=#93c47d]   ✔ [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2698]Vaegir Armoury[/url]
+
+[color=#ffff00][size=4]Your own exceptions[/size][/color]
+   Open [color=#ffd966]Modules[/color]\[color=#f1c232]MixedGearVisualFix[/color]\[color=#ffd966]ModuleData[/color]\[color=#ffd966]pair_exceptions.xml[/color] in any text editor. The file explains itself and has examples to copy. Your exceptions always win over the rules above.
+
+   What a line in it can say:
+[color=#ffd966]   Ban item="some_glove_id" body="some_body_armor_id"[/color] - never together
+[color=#ffd966]   Ban item="some_glove_id" bodies="armor_a,armor_b,armor_c"[/color] - one pair of gloves, several armors
+[color=#ffd966]   Ban items="boots_a,boots_b" body="some_body_armor_id"[/color] - several boots, one armor
+[color=#ffd966]   Ban itemMesh="glove_mesh_name" bodyMesh="armor_mesh_name"[/color] - by model, for all variants of an item at once
+[color=#ffd966]   Ban item="broken_boots"[/color] - never, with any armor
+[color=#ffd966]   Allow item="some_glove_id" body="some_body_armor_id"[/color] - allow a pair that the mod swaps
+
+[color=#6fa8dc]   Updating:[/color] keep a copy of your [color=#ffd966]pair_exceptions.xml[/color] and put it back after the update.
+
+[center][color=#6fa8dc][size=4]Additional languages included (using AI translation)[/size][/color]
+Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe[/center]
+
+[color=#ffff00][size=4]Settings[/size][/color]
+[color=#ffd966]   Logging for debugging[/color] - default [color=#e06666]off[/color]
+
+[color=#6fa8dc]   With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]MixedGearVisualFix[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
+
+[color=#ffff00][size=4]Game versions[/size][/color]
+[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
+
+[color=#ffff00][size=4]Compatibility[/size][/color]
+   Can be added/removed [color=#93c47d]anytime[/color].
+   Does [color=#93c47d]not add data[/color] to save game files.
+[color=#93c47d]   One small Harmony patch[/color] for each supported mod you have. The game itself is not patched.
+   A supported mod that is not installed is no problem.
+[color=#e06666]   Load it after the supported mods[/color], best as the last mod. If it is loaded before them, it cannot find them and does nothing for them.
+
+[color=#ffff00][size=4]Requirements[/size][/color]
+[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url]
+[color=#6aa84f]   Optional: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], for changing the settings in game.
+
+[color=#ffff00][size=4]Installation[/size][/color]
+   Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
+   Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+   Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] (and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], if you use it) must be above it.
+   In the load order, put it below all supported mods, best at the very end.
+
+[color=#ffff00][size=4]Found a problem?[/size][/color]
+   Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+   Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]MixedGearVisualFix[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+
+[color=#ffff00][size=4]For mod authors[/size][/color]
+   This mod does not filter the choices of other mods, because each one picks armor and gloves in its own order. It lets them finish and then runs a Harmony postfix on the method where the finished equipment exists.
+   The support for one more mod is only a few lines. You want your mod to be supported? [color=#93c47d]Leave a comment.[/color]
+
+[color=#a4c2f4]General Credits:[/color]
+   Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+   Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/MixedGearVisualFix]https://github.com/tadastalalas/MixedGearVisualFix[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

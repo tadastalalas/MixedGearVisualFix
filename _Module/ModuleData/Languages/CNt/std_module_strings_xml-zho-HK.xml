@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="繁體中文" />
+	</tags>
+	<strings>
+		<string id="MGVF_pT8wKz3" text="混搭裝備外觀修復" />
+		<string id="MGVF_Vq2nXe7" text="技術設定" />
+		<string id="MGVF_h6RbYs4" text="偵錯記錄" />
+		<string id="MGVF_Lc9mJd5" text="偵錯記錄（僅英文）。[預設：關閉]" />
+	</strings>
+</base>

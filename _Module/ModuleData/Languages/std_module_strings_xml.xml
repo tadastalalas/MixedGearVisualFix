@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="English" />
+	</tags>
+	<strings>
+		<string id="MGVF_pT8wKz3" text="Mixed Gear Visual Fix" />
+		<string id="MGVF_Vq2nXe7" text="Technical settings" />
+		<string id="MGVF_h6RbYs4" text="Logging for debugging" />
+		<string id="MGVF_Lc9mJd5" text="Logging for debugging (English only). [Default: disabled]" />
+	</strings>
+</base>

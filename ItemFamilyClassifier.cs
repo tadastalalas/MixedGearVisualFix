@@ -62,7 +62,11 @@ namespace MixedGearVisualFix
         }
 
         private static bool Contains(string? value, string token) =>
-            !string.IsNullOrEmpty(value) && value!.IndexOf(token, StringComparison.OrdinalIgnoreCase) >= 0;
+            !string.IsNullOrEmpty(value)
+            && Normalize(value!).IndexOf(Normalize(token), StringComparison.OrdinalIgnoreCase) >= 0;
+
+        // Mod names mix ASCII ' and typographic ’ — treat them as equal.
+        private static string Normalize(string s) => s.Replace('\u2019', '\'');
 
         private static void ParseModuleItems(string moduleFolder, ItemFamily family, Dictionary<string, ItemFamily> map)
         {
@@ -91,6 +95,23 @@ namespace MixedGearVisualFix
                     // Malformed third-party XML must never break loading; item stays Vanilla.
                 }
             }
+        }
+        
+        internal static string GetSummary()
+        {
+            EnsureBuilt();
+            int eoe = 0, terra = 0, anno = 0, bens = 0;
+            foreach (ItemFamily family in _familyById!.Values)
+            {
+                switch (family)
+                {
+                    case ItemFamily.EOE: eoe++; break;
+                    case ItemFamily.Terra: terra++; break;
+                    case ItemFamily.Anno: anno++; break;
+                    case ItemFamily.Bens: bens++; break;
+                }
+            }
+            return $"EOE {eoe} | Terra {terra} | Anno {anno} | Ben's {bens}";
         }
     }
 }

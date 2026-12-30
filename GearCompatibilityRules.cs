@@ -25,9 +25,11 @@ namespace MixedGearVisualFix
             switch (bodyFamily)
             {
                 case ItemFamily.Vanilla:
-                    return gloveFamily != ItemFamily.EOE && gloveFamily != ItemFamily.Terra;
+                    return gloveFamily != ItemFamily.EOE && gloveFamily != ItemFamily.Terra && gloveFamily != ItemFamily.Bens;
+                case ItemFamily.Bens:
+                    return gloveFamily != ItemFamily.Vanilla;   // vanilla gloves cause arm gaps on Ben's bodies
                 case ItemFamily.Anno:
-                    if (gloveFamily == ItemFamily.Vanilla) return false;
+                    if (gloveFamily == ItemFamily.Vanilla || gloveFamily == ItemFamily.Bens) return false;
                     if (gloveFamily == ItemFamily.EOE)
                         return !string.IsNullOrEmpty(glove.MultiMeshName) && AnnoCompatibleEoeGloveMeshes.Contains(glove.MultiMeshName);
                     return true;

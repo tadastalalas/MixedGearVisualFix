@@ -125,6 +125,9 @@ namespace MixedGearVisualFix
 
         private void OnSessionLaunched(CampaignGameStarter starter)
         {
+            InformationManager.DisplayMessage(new InformationMessage(
+                $"Mixed Gear Visual Fix: {ItemFamilyClassifier.GetSummary()}", Color.FromUint(0x00FF00FF)));
+            
             foreach (var hero in Hero.AllAliveHeroes.Where(h => h != null && h.IsWanderer))
                 CompatibleGearSweeper.SweepCharacter(hero.CharacterObject);
         }

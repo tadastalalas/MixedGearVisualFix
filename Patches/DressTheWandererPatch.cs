@@ -20,7 +20,13 @@ namespace MixedGearVisualFix.Patches
         {
             if (heroes == null) return;
             foreach (Hero hero in heroes)
-                CompatibleGearSweeper.SweepCharacter(hero?.CharacterObject);
+            {
+                CharacterObject? character = hero?.CharacterObject;
+                if (character == null) continue;
+
+                CompatibleGearSweeper.SweepEquipment(character.Equipment);   // the exact object DTW wrote to
+                CompatibleGearSweeper.SweepCharacter(character);
+            }
         }
     }
 }

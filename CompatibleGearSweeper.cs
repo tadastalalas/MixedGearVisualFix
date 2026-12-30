@@ -9,14 +9,20 @@ namespace MixedGearVisualFix
 
         internal static void SweepCharacter(CharacterObject? character)
         {
-            if (character?.BattleEquipments == null) return;
-            foreach (Equipment equipment in character.BattleEquipments)
-                SweepEquipment(equipment);
+            if (character == null) return;
+
+            if (character.BattleEquipments != null)
+                foreach (Equipment equipment in character.BattleEquipments)
+                    SweepEquipment(equipment);
+
+            if (character.CivilianEquipments != null)
+                foreach (Equipment equipment in character.CivilianEquipments)
+                    SweepEquipment(equipment);
         }
 
         internal static void SweepEquipment(Equipment? equipment)
         {
-            if (equipment == null || equipment.IsCivilian) return;   // civilian sets stay untouched
+            if (equipment == null) return;
 
             ItemObject? bodyItem = equipment[EquipmentIndex.Body].Item;
 
